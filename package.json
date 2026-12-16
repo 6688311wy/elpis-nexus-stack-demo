@@ -1,0 +1,26 @@
+{
+  "name": "elpis-nexus-stack-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "set _ENV=local&& nodemon ./server.js",
+    "beta": "set _ENV=beta&& node ./server.js",
+    "prod": "set _ENV=production&& node ./server.js",
+    "build:dev": "set _ENV=local&& node --max-old-space-size=4096 ./build.js",
+    "build:prod": "set _ENV=production&& node ./build.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/6688311wy/elpis-nexus-stack-demo.git"
+  },
+  "author": "陪伴",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/6688311wy/elpis-nexus-stack-demo/issues"
+  },
+  "homepage": "https://github.com/6688311wy/elpis-nexus-stack-demo#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
