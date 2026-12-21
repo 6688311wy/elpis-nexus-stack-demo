@@ -155,7 +155,8 @@ module.exports = {
                         },
                         type: 'primary',
                         plain: true,
-                    }],
+                    },
+                ],
                     rowButtons: [
                         {
                             label: '查看详情',
