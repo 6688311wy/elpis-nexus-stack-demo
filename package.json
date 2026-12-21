@@ -1,5 +1,5 @@
 {
-  "name": "elpis-nexus-stack-demo",
+  "name": "@6688311wy/elpis-nexus-stack-demo",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -22,5 +22,8 @@
   "homepage": "https://github.com/6688311wy/elpis-nexus-stack-demo#readme",
   "devDependencies": {
     "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "@6688311wy/elpis": "^1.0.1"
   }
 }
